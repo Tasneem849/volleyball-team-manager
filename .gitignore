@@ -1,0 +1,12 @@
+.vs/
+bin/
+obj/
+**/bin/
+**/obj/
+node_modules/
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
+CHAT_TRANSCRIPTS.txt
